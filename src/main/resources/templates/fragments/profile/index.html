@@ -1,10 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
-</head>
-<body>
-$END$
-</body>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<th:block th:insert="fragments/header :: body"></th:block>
+
+<h2>Your Profile</h2>
+
+<div class="card p-4">
+    <p><strong>Username:</strong> <span th:text="${username}"></span></p>
+    <p><strong>Total Sessions:</strong> <span th:text="${sessionCount}"></span></p>
+    <p><strong>Total Logged Workouts:</strong> <span th:text="${workoutCount}"></span></p>
+</div>
+
+<th:block th:insert="fragments/footer :: body"></th:block>
+
 </html>
